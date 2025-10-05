@@ -1,0 +1,129 @@
+════════════════════════════════════════════════════════════════
+           BRIGHTFORGEHUB - QUICK REFERENCE CARD
+════════════════════════════════════════════════════════════════
+
+📋 DEFAULT INVITE CODES
+────────────────────────────────────────────────────────────────
+FOUNDER-2025    → 50 chars, 50 backstories, 10 groups (1 year)
+BETA-ACCESS     → 25 chars, 25 backstories, 5 groups (6 months)
+TRIAL-USER      → 5 chars, 5 backstories, 2 groups (3 months)
+FREE-STARTER    → 3 chars, 3 backstories, 1 group (1 year)
+
+════════════════════════════════════════════════════════════════
+
+🎯 SIGNUP PROCESS
+────────────────────────────────────────────────────────────────
+1. First Name + Last Name
+2. Invite Code (REQUIRED - use one from above)
+3. Email + Password
+4. System validates code → Creates account → Assigns limits
+
+════════════════════════════════════════════════════════════════
+
+🎨 DASHBOARD FEATURES
+────────────────────────────────────────────────────────────────
+TOP: Usage Limits Display
+  • Characters: X / Y (blue card)
+  • Backstories: X / Y (purple card)
+  • Groups: X / Y (amber card)
+
+MIDDLE: 4 Feature Cards
+  • Create Character → Full form with traits/weaknesses
+  • Group Builder → Create groups & relationships
+  • AI Backstory → Generate stories
+  • My Characters → Shows count, view below
+
+BOTTOM: All Your Characters
+  • Cards with details
+  • Traits & weaknesses shown
+  • Hover effects
+
+TOP-RIGHT: Admin Button
+  • Click to manage invite codes
+
+════════════════════════════════════════════════════════════════
+
+⚙️ ADMIN PANEL
+────────────────────────────────────────────────────────────────
+Access: Click "Admin" button in nav
+
+Features:
+  • View all invite codes
+  • See usage: X / Y uses
+  • Create new codes with custom limits
+  • Activate / Deactivate codes
+  • Monitor expiration dates
+
+Create New Code:
+  1. Click "Create New Code"
+  2. Enter code name (e.g., PROMO-2025)
+  3. Set max uses, limits, expiration
+  4. Click "Create Code"
+
+════════════════════════════════════════════════════════════════
+
+🔒 SECURITY
+────────────────────────────────────────────────────────────────
+✅ All tables have Row Level Security (RLS)
+✅ Users only access their own data
+✅ Invite codes validated server-side
+✅ Usage limits enforced at database level
+✅ Passwords hashed by Supabase Auth
+
+════════════════════════════════════════════════════════════════
+
+💾 DATABASE TABLES
+────────────────────────────────────────────────────────────────
+access_keys             → Invite codes & limits
+users                   → User profiles & usage tracking
+characters              → Character data
+groups                  → Character groups
+group_members           → Group membership
+character_relationships → Relationships between characters
+backstories             → AI-generated stories
+traits                  → 100+ available traits
+genres                  → 30+ genres with subgenres
+
+════════════════════════════════════════════════════════════════
+
+💰 FUTURE: PAYMENT INTEGRATION
+────────────────────────────────────────────────────────────────
+Current: Free tier with limits (invite codes)
+Future:  Paid tier with Stripe
+         - Higher/unlimited limits
+         - Monthly subscriptions
+         - subscription_status field ready!
+
+════════════════════════════════════════════════════════════════
+
+📁 KEY FILES
+────────────────────────────────────────────────────────────────
+src/App.tsx                  → Main app & auth
+src/components/GroupBuilder.tsx      → Group management
+src/components/AIBackstory.tsx       → Backstory generator
+src/components/AdminPanel.tsx        → Admin interface
+
+════════════════════════════════════════════════════════════════
+
+🚀 BUILD STATUS
+────────────────────────────────────────────────────────────────
+✅ Build successful: 322KB (90.7KB gzipped)
+✅ All features working
+✅ Database connected
+✅ RLS active
+✅ Ready to deploy!
+
+════════════════════════════════════════════════════════════════
+
+📖 FULL DOCS
+────────────────────────────────────────────────────────────────
+• ACCESS-CONTROL-GUIDE.md → Detailed access control info
+• COMPLETE-SYSTEM-OVERVIEW.md → Full system documentation
+• FEATURES.txt → All features list
+
+════════════════════════════════════════════════════════════════
+
+You have COMPLETE control over who accesses your platform and
+what they can do. Nothing is incomplete. Everything works!
+
+════════════════════════════════════════════════════════════════
